@@ -1,0 +1,411 @@
+<title>Egypt Oleoresins</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap">
+<style>
+/* Layout: editorial single column, 760px reading width, banda medianoche en portada, tablas y gráficas sobre fondo sólido */
+:root{
+  --midnight:#001e3d; --blue:#004070; --mid:#3972a9; --grey:#d9d9d9;
+  --bg:#f6f8fa; --surface:#ffffff; --fg:#10233a; --muted:#51647a; --line:#d9dee4;
+  --up:#b3261e; --down:#1e7a46; --warn:#a15c00; --band:#001e3d; --band-fg:#ffffff;
+  --viz1:#004070; --viz2:#3972a9; --viz3:#8fb0d1; --viz4:#c3ccd6;
+  --font:'Montserrat',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#071624; --surface:#0d2238; --fg:#e8eef5; --muted:#9fb2c6; --line:#22405e;
+  --up:#ff8a80; --down:#6fd39a; --warn:#f0b35a; --band:#001e3d; --band-fg:#fff;
+  --viz1:#6aa6dc; --viz2:#3972a9; --viz3:#2a5683; --viz4:#4a6279; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#071624; --surface:#0d2238; --fg:#e8eef5; --muted:#9fb2c6; --line:#22405e;
+  --up:#ff8a80; --down:#6fd39a; --warn:#f0b35a; --band:#001e3d; --band-fg:#fff;
+  --viz1:#6aa6dc; --viz2:#3972a9; --viz3:#2a5683; --viz4:#4a6279; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--font);font-weight:400;font-size:14px;line-height:1.6;margin:0}
+.wrap{max-width:820px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px))}
+header.cover{background:var(--band);color:var(--band-fg);padding-block:40px 36px}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;opacity:.8;margin:0 0 14px}
+h1{font-weight:300;font-size:clamp(28px,5vw,42px);line-height:1.1;letter-spacing:.02em;text-transform:uppercase;margin:0 0 14px;text-wrap:balance}
+h1 b{font-weight:700}
+.thesis{font-size:16px;font-weight:300;max-width:62ch;margin:0}
+.meta{font-size:12px;opacity:.75;margin-top:18px}
+h2{font-size:15px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+:root[data-theme="dark"] h2{color:var(--viz1)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) h2{color:var(--viz1)}}
+h3{font-size:13px;font-weight:700;margin:18px 0 6px}
+section{padding-block:30px;border-bottom:1px solid var(--line)}
+p{margin:0 0 10px;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-top:6px}
+.kpi{background:var(--surface);border:1px solid var(--line);padding:14px}
+.kpi .v{font-size:26px;font-weight:300;font-variant-numeric:tabular-nums;color:var(--fg)}
+.kpi .l{font-size:12px;color:var(--muted);line-height:1.4}
+.kpi .s{font-size:11px;color:var(--muted);margin-top:6px}
+.up{color:var(--up);font-weight:600}.down{color:var(--down);font-weight:600}
+.pair{display:flex;flex-wrap:wrap;gap:12px}
+.pair figure{margin:14px 0 0;flex:1 1 300px;min-width:0}
+figure{margin:14px 0;background:var(--surface);border:1px solid var(--line);padding:14px}
+figcaption.t{font-size:13px;font-weight:700;margin-bottom:8px}
+figcaption.src{font-size:11px;color:var(--muted);margin-top:8px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+svg text{font-family:var(--font);fill:var(--fg);font-size:11px;font-variant-numeric:tabular-nums}
+svg .m{fill:var(--muted)}
+.tw{overflow-x:auto;margin:10px 0;background:var(--surface);border:1px solid var(--line)}
+table{border-collapse:collapse;width:100%;font-size:12px;font-variant-numeric:tabular-nums}
+th,td{padding:8px 10px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;white-space:nowrap}
+td.n,th.n{text-align:right}
+tr:last-child td{border-bottom:0}
+.tag{display:inline-block;font-size:10px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:2px 6px;border:1px solid currentColor}
+.t-ok{color:var(--down)}.t-w{color:var(--warn)}.t-r{color:var(--up)}
+.sowhat{background:var(--band);color:var(--band-fg);padding:16px 18px;margin:16px 0}
+.sowhat h3{margin:0 0 6px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.8}
+.sowhat p{margin:0 0 6px}
+ul{margin:6px 0 10px;padding-left:18px;max-width:70ch}li{margin-bottom:4px}
+.note{font-size:12px;color:var(--muted)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);padding:14px}
+.card h3{margin-top:0}
+footer{padding-block:26px 40px;font-size:11px;color:var(--muted)}
+footer ol{padding-left:16px;max-width:none}
+footer a{color:var(--mid);word-break:break-all}
+@media print{
+  @page{size:Letter;margin:15mm 13mm 14mm;@top-left{content:"MARKET READ · NATURALS · ROBERTET";font:600 6.5pt Montserrat,sans-serif;letter-spacing:.14em;color:#51647a;vertical-align:bottom;padding-bottom:3mm}@top-right{content:"OLEORESINS IN EGYPT · NOV 2026";font:600 6.5pt Montserrat,sans-serif;letter-spacing:.14em;color:#51647a;vertical-align:bottom;padding-bottom:3mm}@bottom-left{content:"Futuring Naturals®";font:300 7pt Montserrat,sans-serif;color:#51647a;vertical-align:top;padding-top:3mm}@bottom-right{content:counter(page);font:600 7.5pt Montserrat,sans-serif;color:#001e3d;vertical-align:top;padding-top:3mm}}
+  @page:first{@top-left{content:none}@top-right{content:none}}
+  body{background:#fff;font-size:9.2pt;line-height:1.4;color:#10233a;--bg:#fff;--surface:#fff;--fg:#10233a;--muted:#51647a;--line:#cfd6de}
+  .wrap{max-width:none;padding:0}
+  header.cover{padding-block:22px 20px;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .wrap.in{padding-inline:13mm}
+  section{padding-block:14px;break-inside:auto}
+  figure,.card,.kpi,.sowhat,tr{break-inside:avoid}
+  h2,h3{break-after:avoid}
+  h3{break-after:avoid}
+  .wrap.in section:last-of-type{border-bottom:0}
+  .kpis{grid-template-columns:repeat(4,1fr)}
+  .kpi .l{font-size:7.5pt}
+  .sowhat{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  table{font-size:8pt}
+  figcaption.src,.note,footer{font-size:7pt}
+  .kpi .v{font-size:19pt}
+  .tw{overflow:visible}
+  .pair{flex-wrap:nowrap}
+  #comercio{break-before:page}
+  footer ol{columns:2;column-gap:14px}
+  footer li{break-inside:avoid}
+  footer a{word-break:break-all}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+
+<header class="cover"><div class="wrap in">
+  <p class="eyebrow">Market read · Naturals · Robertet</p>
+  <h1>Oleoresins in <b>Egypt</b></h1>
+  <p class="thesis">Egypt imports its spice extracts from India and China and exports mainly to Saudi Arabia, Libya and France. It is a small market (US$6.3 M imported in 2025) and constrained by the exchange rate. As an origin, Egypt matters for seed spices, not for black pepper, turmeric or paprika oleoresins.</p>
+  <p class="meta">Data cut-off: 19 November 2026 · Imports through 2025; exports through 2024 · Built on the reports project</p>
+</div></header>
+
+<main class="wrap in">
+
+<section id="resumen">
+  <h2>The market on one page</h2>
+  <div class="kpis">
+    <div class="kpi"><div class="v">US$6.3 M</div><div class="l">HS 3301.90 imports (2025)</div><div class="s"><span class="up">+12%</span> vs 2024 · −19% vs 2022</div></div>
+    <div class="kpi"><div class="v">91%</div><div class="l">Sourced from India and China (2025)</div><div class="s">India 81% · China 10%</div></div>
+    <div class="kpi"><div class="v">US$6.7 M</div><div class="l">HS 3301.90 exports (2024)</div><div class="s"><span class="down">−33%</span> vs 2023 (US$10.0 M)</div></div>
+    <div class="kpi"><div class="v">≈53.5</div><div class="l">EGP per USD, 15 Nov 2026</div><div class="s">Local bank quotes, not an official Central Bank rate</div></div>
+  </div>
+  <p style="margin-top:14px">Three takeaways for the commercial team:</p>
+  <ul>
+    <li><b>A small, concentrated import market.</b> Two origins explain 91% of value in 2025, and their weights swing every year: India held 75% in 2022, 47% in 2023, 60% in 2024 and 81% in 2025. China went from 12% to 47%, then to 30% and 10%.</li>
+    <li><b>The brakes are the dollar, the paperwork and freight.</b> Foreign-currency availability, the advance cargo registration (ACID) and the rise in freight from India since the Hormuz crisis.</li>
+    <li><b>As an origin, Egypt is a seed-spice source.</b> Cumin, coriander, fennel, caraway, anise and fenugreek. Its oleoresins and oils are a niche business with few verifiable players.</li>
+  </ul>
+</section>
+
+<section id="comercio">
+  <h2>Foreign trade: what comes in and what goes out</h2>
+  <p>Heading 3301.90 groups extracted oleoresins, essential-oil concentrates, terpenic by-products and distilled waters. It does not separate spice oleoresins. Use it as a trend and origin indicator, not as an exact oleoresin volume.</p>
+  <div class="pair">
+  <figure>
+    <figcaption class="t">Imports rose for a second year but remain below the 2022 peak</figcaption>
+    <div id="c-trade"></div>
+    <figcaption class="src">Source: UN Comtrade (reporter Egypt, HS 330190, flows M and X, values in US$). 2024 and 2025 data may be revised. 2025 exports not queried.</figcaption>
+  </figure>
+  <figure>
+    <figcaption class="t">India dominates again (81% in 2025) after tying with China in 2023</figcaption>
+    <div id="c-origen"></div>
+    <figcaption class="src">Source: UN Comtrade, Egypt imports HS 330190 by partner. "Other": Indonesia, United Kingdom, Lebanon, Canada and more than 10 countries.</figcaption>
+  </figure>
+</div>
+  <figure>
+    <figcaption class="t">Saudi Arabia, Libya and France take 68% of 2024 exports</figcaption>
+    <div id="c-export"></div>
+    <figcaption class="src">Source: UN Comtrade, Egypt HS 330190 exports by destination, US$ M and 2024 share. Diamond: 2023 value (Iraq not available). Iraq, UAE and Germany add up to 11%; the UK, USA and Switzerland (US$1.3 M, 1.0 M and 0.6 M in 2023) dropped out of the top 10.</figcaption>
+  </figure>
+  <p class="note">Exports shifted toward the Middle East and Libya and away from the UK, USA and Switzerland. This is the pattern of an exporter selling local oils and concentrates to neighbours and to France, not re-selling imported spice oleoresins.</p>
+  <h3>Two warnings about the data</h3>
+  <ul>
+    <li><b>The reported weight looks estimated.</b> In each year every partner shows the same value per kilo (≈US$23.5 in 2024 for India, China and Indonesia). That happens when weight is derived from value. Egypt reports only at 6 digits, with no national lines separating oleoresins. We do not use it as a price.</li>
+    <li><b>Neighbouring heading:</b> vegetable extracts HS 1302.19 totalled US$6.4 M in 2024 (US$8.0 M in 2022). Suppliers are Spain (24%), China (22%), Denmark (16%) and Türkiye (10%): a different botanical-extract market with a more European origin.</li>
+  </ul>
+</section>
+
+<section id="precios">
+  <h2>Price levels</h2>
+  <p>There is no verifiable public series of CIF oleoresin prices for Egypt. This table brings together the closest data: unit values of actual India-to-Egypt shipments, export unit values and supplier lists. <span class="tag t-ok">A</span> means a page was opened with a dated data point; <span class="tag t-w">B</span> means the figure comes from a search-engine summary and the page was not opened. Almost everything is B. Use it to guide quoting, not as a confirmed price.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Product and grade</th><th class="n">USD/kg</th><th>Basis</th><th>Date</th><th>Qual.</th></tr></thead>
+    <tbody>
+      <tr><td>Paprika 80,000 CU, oil soluble</td><td class="n">16.67 – 17.00</td><td>India → Egypt shipments (Volza, HS 33019022), incoterm not stated</td><td>Jul 2024</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Paprika "refined", no CU</td><td class="n">13.44 – 19.31</td><td>India → Egypt shipments (Volza)</td><td>May 2025</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Paprika 100,000 CU</td><td class="n">22 – 28</td><td>Alibaba list, China, 500 kg minimum</td><td>live in 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Paprika, ungraded</td><td class="n">21.85 (Ecuador) · 11.2 – 17.8 (Korea)</td><td>Import unit value, small samples</td><td>Jan and Mar 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Capsicum 6.6% capsaicin (≈1 M SHU)</td><td class="n">25 – 30</td><td>Indian shipments and catalogue (Volza, Shiva Exports)</td><td>May 2025</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Black pepper (extract)</td><td class="n">77.30 (Sep 2025: 45.77)</td><td>India export unit value (Tridge); part of the jump may be grade mix</td><td>Feb 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Ginger (extract)</td><td class="n">57.48</td><td>India export unit value (Tridge)</td><td>May 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Turmeric</td><td class="n">≈13</td><td>India unit value, re-import lot</td><td>2024</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Nutmeg</td><td class="n">34.10 – 38.10</td><td>Distributor list, unit not stated</td><td>undated</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Capsicum 6.6% · black pepper · turmeric · ginger · clove · cassia</td><td class="n">21.84 · 44.53 · 26.73 · 33.26 · 71.77 · 103.28</td><td>India → Egypt shipments seen on Zauba</td><td>2015–2016</td><td><span class="tag t-ok">A</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Celery, cumin and turmeric only have undated rupee lists (celery INR 850–1,450/kg; cumin INR 1,200–7,500/kg), which we do not convert to dollars without a dated exchange rate. There is no 2026 oleoresin price for coriander, fennel, clove, garlic or onion: only essential oils or extracts, which are different products.</p>
+  <h3>Working band for quoting (the report's inference)</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Product</th><th class="n">Band USD/kg</th><th>How we got there</th></tr></thead>
+    <tbody>
+      <tr><td>Paprika 80,000 CU</td><td class="n">17 – 23</td><td>2024–25 shipments to Egypt plus the 10–15% rise of early 2026</td></tr>
+      <tr><td>Paprika 100,000 CU</td><td class="n">22 – 28</td><td>The only coherent China list; the US$70–80 ones look like small lots</td></tr>
+      <tr><td>Capsicum 1 M SHU</td><td class="n">25 – 30</td><td>2025 Indian shipments</td></tr>
+      <tr><td>Black pepper</td><td class="n">45 – 77</td><td>25 kg retail list to the Feb 2026 unit value</td></tr>
+      <tr><td>Ginger</td><td class="n">45 – 60</td><td>May 2026 unit value and Alibaba list</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">These are guide bands, not quotations. For CIF Alexandria add freight and surcharges (see the freight section).</p>
+  <h3>Raw material: what pushes the price</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Raw material</th><th>Price</th><th>Date</th><th>Qual.</th></tr></thead>
+    <tbody>
+      <tr><td>Turmeric, Nizamabad (India)</td><td>INR 28,000/quintal, record; about +85% since May (≈15,000)</td><td>19 Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Red chilli, Guntur (India)</td><td>INR 27,500/quintal; southern acreage −30–40%</td><td>16 Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Black pepper, Vietnam · India</td><td>EUR 5.55–6.45/kg FOB (≈US$7,350/t) · EUR 5.98/kg FOB</td><td>14 Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Cumin, Egypt 99.9%</td><td>EUR 3.65/kg FOB Cairo (March: 4.35)</td><td>14 Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Cumin, Unjha (India)</td><td>INR 25,000–26,000/quintal</td><td>Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Whole paprika, Peru</td><td>≈US$4.55/kg FOB (2025: 2.85)</td><td>Jan–Aug 2026</td><td><span class="tag t-w">B</span></td></tr>
+      <tr><td>Cardamom, Idukki · dry ginger India</td><td>INR 3,010–3,100/kg · EUR 3.10/kg FOB</td><td>5–6 Nov 2026</td><td><span class="tag t-w">B</span></td></tr>
+    </tbody>
+  </table></div>
+  <h3>Trend reading</h3>
+  <ul>
+    <li><b>Paprika and capsicum:</b> firm to rising from India (spot up 10–15% year on year in early 2026). Chinese colour is stable or softer on more pepper-for-pigment acreage.</li>
+    <li><b>Turmeric:</b> sharp, recent rise in the raw material. It should reach the oleoresin with a one to three month lag: expect higher quotes in the first quarter of 2027.</li>
+    <li><b>Black pepper:</b> firm and high at origin.</li>
+    <li><b>Cumin:</b> Egyptian is falling while Indian is rising. A cumin oleoresin made from Egyptian seed gains competitiveness.</li>
+  </ul>
+  <h3>Exchange rate</h3>
+  <p>The dollar quoted between 53.36 and 53.84 EGP at Egyptian banks from 12 to 15 November 2026. A 2024 assessment of the Egyptian market describes a sharp fall in imports because of foreign-currency shortages. We found no official Central Bank of Egypt figure for November.</p>
+  <p class="note">B sources (pages not opened): Volza, Tridge, Alibaba, Shiva Exports, Commodity Board, Hans India, BigMint, Agraria. Per-row detail and URLs in precios_2026.md. To move data to A, open Volza, Tridge and the India Spices Board export table.</p>
+</section>
+
+<section id="fletes">
+  <h2>Freight from India</h2>
+  <p>Customers report much higher freight. Public data supports this: the Hormuz crisis, from 28 February 2026, pushed up freight rates and war and fuel surcharges. Since October carriers are returning to Suez and rates are easing, but they remain above the pre-crisis level.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Indicator</th><th class="n">Value</th><th>Date</th><th>Source</th></tr></thead>
+    <tbody>
+      <tr><td>Drewry World Container Index</td><td class="n">US$4,389/40 ft (−4.3% vs peak)</td><td>5 Nov 2026</td><td>Drewry (Sourcing Journal)</td></tr>
+      <tr><td>Shanghai–Genoa</td><td class="n">US$4,166/40 ft (8 Oct: 3,696)</td><td>5 Nov 2026</td><td>Drewry</td></tr>
+      <tr><td>Far East–Mediterranean</td><td class="n">≈US$4,105/40 ft (+23% vs 28 Feb)</td><td>2 Oct 2026</td><td>Xeneta</td></tr>
+      <tr><td>Maersk ECS surcharge, North West India and Pakistan to Mediterranean</td><td class="n">US$4,100 → 5,100/40 ft</td><td>until 14 Aug → from 15 Aug</td><td>Maersk</td></tr>
+      <tr><td>Maersk ECS surcharge, South and East India to Mediterranean</td><td class="n">US$4,400 → 5,400/40 ft</td><td>same change</td><td>Maersk</td></tr>
+      <tr><td>JNPT–Jebel Ali (Gulf lane)</td><td class="n">US$734 (2025 avg) → 6,216</td><td>April 2026</td><td>Drewry</td></tr>
+      <tr><td>War-risk surcharges on Indian exporters</td><td class="n">up to ≈US$7,000/container</td><td>undated</td><td>Secondary source</td></tr>
+      <tr><td>Terminal handling in Egypt (THC)</td><td class="n">US$215 Alexandria · US$225 Port Said, 40 ft</td><td>Sep 2026</td><td>Maersk</td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">Maersk surcharges are per container and add to the base rate. We found no published all-in India–Alexandria or Port Said rate for 2026. Maersk's September and October figures (changes effective 1 and 7 October) could not be read clearly and are not included.</p>
+  <h3>What it means for oleoresin</h3>
+  <ul>
+    <li><b>In a full container it weighs little.</b> With a US$5,000 surcharge and 20 t of cargo, the cost is about US$0.25/kg (illustrative calculation). Against US$25–40/kg for a 40,000 CU paprika, that is under 1% of value.</li>
+    <li><b>In small lots it weighs far more.</b> For consolidated cargo (LCL), samples and orders of one or two drums, freight and surcharges per kilo are several times higher. This is where customers feel it.</li>
+    <li><b>The route does not cross Hormuz.</b> India–Alexandria heads for the Red Sea and Suez. The effect arrives indirectly: general surcharges, reassigned vessels, war-risk insurance and costlier fuel.</li>
+    <li><b>The risk is lead time and space.</b> Diversions and congestion lengthen transit, and Egypt requires an ACID before shipping. Plan ahead and ask for prices with an explicit incoterm (FOB or CIF) and a validity date for surcharges.</li>
+    <li><b>Direction:</b> an 18 November report says carriers may secure only part of the November increases they announced. An escalation in Hormuz is the main upside risk.</li>
+  </ul>
+  <p class="note">Sources: Drewry and Xeneta via Sourcing Journal, Cyprus Shipping News (18 Nov 2026) and SAFETY4SEA; Maersk 2026 notices (India–Mediterranean ECS and Egypt THC); Hellenic Shipping News. Request a firm quotation from Maersk, MSC or Hapag-Lloyd from Nhava Sheva or Mundra to Alexandria or Port Said.</p>
+</section>
+
+<section id="demanda">
+  <h2>Importers and demand</h2>
+  <div class="sowhat">
+    <h3>Limit of this analysis</h3>
+    <p>No open customs record names an Egyptian importer of oleoresins: the databases (Volza, Seair, ImportGenius, Zauba) show aggregates or ask for payment. What follows is built from industrial presence, trade fairs and company announcements. All evidence is <span class="tag t-w">B</span> (search-engine summary, page not opened). It is a list of who to call, not of who buys oleoresin.</p>
+  </div>
+  <p>Egypt imported US$46.4 M of spices in 2024 (22nd worldwide, OEC). Oleoresin is a small fraction of that flow and is bought mostly through the flavour houses and seasoning formulators, not directly by processors.</p>
+  <h3>P1 · Flavour houses with a plant in Egypt</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Company</th><th>Where</th><th>What is known</th></tr></thead>
+    <tbody>
+      <tr><td>Givaudan Egypt SAE</td><td>6th of October, Giza</td><td>Plant since 1996, focused on snacks, savoury and beverages. Volza (summary) records paprika oleoresin from China between 2019 and 2022; ImportGenius shows only 4 shipments</td></tr>
+      <tr><td>Symrise Egypt</td><td>Cairo; new plot at e2, 6th of October</td><td>Creative centre since November 2019. 30,000 m² plot signed in February 2025 to consolidate and double production; no opening date</td></tr>
+      <tr><td>IFF Egypt (incl. Frutarom)</td><td>Cairo / 6th of October</td><td>Flavour site since 1979, renovated and expanded in 2017</td></tr>
+      <tr><td>Kerry via AlMera Foods / Allied Chemical Group</td><td>Nasr City and Giza</td><td>AlMera presents itself as Kerry's exclusive production partner in Egypt. Seasoning-blend and natural-extract centre</td></tr>
+      <tr><td>Döhler Egypt (ex Delta Aromatic)</td><td>Cairo</td><td>Döhler's first plant in Africa: fruit concentrates and a flavour unit</td></tr>
+    </tbody>
+  </table></div>
+  <h3>P2 · Local flavour and seasoning formulators</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Company</th><th>Where</th><th>What is known</th></tr></thead>
+    <tbody>
+      <tr><td>Namaa Flavors &amp; Fragrances</td><td>10th of Ramadan</td><td>EGP 250 M investment announced in October 2025 for a natural aroma isolation unit</td></tr>
+      <tr><td>Kamena Products</td><td>Giza; plant in 10th of Ramadan</td><td>Since 1976. Flavours, natural and synthetic colours, spice blends</td></tr>
+      <tr><td>Techno Taste</td><td>6th of October</td><td>Flavours and seasonings for meat processors</td></tr>
+      <tr><td>EGY Dairy (additives)</td><td>10th of Ramadan</td><td>Since 1997. Tailored systems for processed meat, snacks and dairy</td></tr>
+      <tr><td>AFF (Alexandria) · Flavour House · Flavor Tech (Royalpack)</td><td>Alexandria · Giza · Giza</td><td>Powder and liquid flavours. Directories and market lists only</td></tr>
+    </tbody>
+  </table></div>
+  <h3>P3 · Specialty distributors</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Company</th><th>Where</th><th>What is known</th></tr></thead>
+    <tbody>
+      <tr><td>Azelis Egypt (with Orkila)</td><td>Cairo</td><td>Food lab since 2022. Orkila was Kalsec's exclusive distributor in MENA in 2012; we do not know if it still is</td></tr>
+      <tr><td>IMCD Egypt · Manuchar Egypt</td><td>Cairo</td><td>IMCD is growing in food from scratch; Manuchar opened a subsidiary in January 2023</td></tr>
+      <tr><td>SAMORAL (Saad Moursi &amp; Co.)</td><td>Egypt, office in Alexandria</td><td>EXBERRY (GNT) distributor, a competitor in natural colours, per Fi Africa 2026</td></tr>
+      <tr><td>Safic-Alcan</td><td>n.a.</td><td>Egypt catalogue lists Symcolor paprika extract (Symrise)</td></tr>
+    </tbody>
+  </table></div>
+  <h3>P4 · Large processors (buy through the houses)</h3>
+  <p>Chipsy/PepsiCo Egypt (about 60% of snacks), Kraft Heinz Cairo Food Industries (US$50 M expansion opened in September 2024, 53,000 t a year, 90% local ingredients), Nestlé Maggi, Unilever, Indomie Egypt, Cairo Poultry (Koki, Americana), Halwani, Atyab and Faragalla. They tend to buy seasonings and blends already formulated, so Robertet would reach them through the P1 and P2 houses.</p>
+  <h3>Who does not appear with a plant in Egypt</h3>
+  <p>dsm-firmenich (animal nutrition only, in Sadat City), Mane, Sensient, Takasago, Kalsec, Oterra and ADM/WILD. Robertet covers the region from Robertet Middle East FZ-LLC, in Dubai Science Park.</p>
+  <h3>Exporters that mention Egypt</h3>
+  <p>Plant Lipids and Synthite have IngredientsNetwork listings marked "supplied from Egypt", which could point to a local agent or stock; this is not confirmed. Seair counts 118 oleoresin records with Egypt as destination, but the names sit behind a paywall. No Egyptian customer of Indian exporters was named.</p>
+  <div class="sowhat">
+    <h3>Commercial priority</h3>
+    <p>First P1 and Kerry/AlMera: they already buy natural ingredients and can confirm whether they buy oleoresin directly or through their parent. Then Kamena, Techno Taste and EGY Dairy, which serve meat processors. In natural colours, SAMORAL (GNT) is the competitor to watch.</p>
+  </div>
+</section>
+
+<section id="proveedores">
+  <h2>Suppliers</h2>
+  <h3>Based in Egypt</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Company</th><th>What it states</th><th>Stated certifications</th><th>Evidence</th></tr></thead>
+    <tbody>
+      <tr><td>Spice Kingdom</td><td>Founded 1919, 201–500 employees. Supplies 7,000 t/year of herbs, seeds, spices, essential oils, oleoresins and extracts. Incoterm EXW</td><td>BRC, ISO 22000, USDA and EU Organic, SMETA/SEDEX</td><td><span class="tag t-ok">Nutrada profile, Apr 2026</span></td></tr>
+      <tr><td>Alaghsan Egypt for Herbs &amp; Spices</td><td>Cairo, since 2005. Herbs, seeds and oils/oleoresins. Sells to Europe, USA, Brazil, Paraguay and South Africa</td><td>BRC, ECOA, FDA, ISO, SGS</td><td><span class="tag t-w">Directory, self-declared</span></td></tr>
+      <tr><td>Al Rais Egypt</td><td>Bulk herbs and seeds (chamomile, hibiscus, cumin, basil). No oleoresins shown</td><td>ISO 22000, HACCP, organic</td><td><span class="tag t-w">Own website</span></td></tr>
+      <tr><td>Hyder for Spices</td><td>Since 1991, spices, herbs, nuts</td><td>n.a.</td><td><span class="tag t-w">Own website</span></td></tr>
+    </tbody>
+  </table></div>
+  <p class="note">B2B directories (madeinegypt, Tridge) list dozens of firms offering "paprika, ginger, cumin oleoresin" with no capacity data. Confirm specifications, capacity and certificates in writing before qualifying any supplier. We found no Egyptian celery oleoresin producer.</p>
+  <h3>Origins supplying Egypt</h3>
+  <p>India and China hold 91% of value (2025). The supplier names below come from global directories, and are not verified against shipments to Egypt:</p>
+  <ul>
+    <li><b>India:</b> Plant Lipids, Synthite, Akay (Oterra), Mane Kancor, Vidya Herbs.</li>
+    <li><b>China:</b> Chenguang Biotech (paprika and capsicum), Henan Sunlight.</li>
+    <li><b>Other partners 2022–2024:</b> Sri Lanka (5% in 2022), Indonesia (4% in 2024), United Kingdom (3% in 2024), Lebanon.</li>
+  </ul>
+  <p class="note">Historical Zauba records (2013–2016) show India shipping seed oleoresins to Egypt (coriander, cumin, celery, fenugreek, fennel), which suggests Egypt imported them rather than produced them. We found no Egyptian producer of paprika, capsicum, pepper or turmeric oleoresin with evidence. In seed oils, A. Fakhry, Fridal and Al Sheikh appear, with no capacity data. Some Plant Lipids and Akay listings appear on B2B platforms as "supplied from Egypt". They are likely intermediaries; we do not treat them as Egyptian production.</p>
+</section>
+
+<section id="logistica">
+  <h2>Regulation and logistics</h2>
+  <ul>
+    <li><b>ACID (Advance Cargo Information):</b> mandatory for sea cargo since October 2021 and for air cargo since 1 January 2026. The importer requests it on the Nafeza platform using the proforma invoice. Without an ACID the cargo cannot enter. It must appear on the commercial invoice, certificate of origin and transport documents. Valid for six months.</li>
+    <li><b>Sanitary requirements (per a summary of the USDA 2025 FAIRS report, not opened):</b> the positive list of colours and additives is NFSA Decision 4/2020. The certificate of analysis must state scientific name and concentration. If the shipment declares halal, the certificate is issued by IS EG Halal. Import VAT is 14%.</li>
+    <li><b>Foreign currency:</b> access to dollars has constrained ingredient imports. Agree payment terms and lead times with each customer.</li>
+    <li><b>Not verified:</b> duty and sanitary registration applicable to HS 3301.90 in Egypt. Pending a query to the Egyptian Customs Authority.</li>
+  </ul>
+</section>
+
+<section id="lectura">
+  <h2>Reading for Robertet</h2>
+  <div class="cols">
+    <div class="card"><h3>Opportunity</h3><ul>
+      <li>Serve houses with a local presence (Symrise, Givaudan, Kerry) with oleoresins of stable specification, not on price.</li>
+      <li>Source Egyptian seeds (cumin, coriander, fennel, caraway, fenugreek) for in-house essential oils and extracts.</li>
+    </ul></div>
+    <div class="card"><h3>Risk</h3><ul>
+      <li>Dollar pricing against a market that switches between India and China every year.</li>
+      <li>Payments and foreign currency. The local importer carries the dollar-access risk.</li>
+    </ul></div>
+    <div class="card"><h3>Pending</h3><ul>
+      <li>Mirror data from India (reporter 699, partner Egypt) by national line: it would split out the oleoresin share of 60–81% of Egypt's imports.</li>
+      <li>Company-level customs data, and confirming who buys oleoresin among the P1 and P2 houses.</li>
+      <li>HS 3301.90 duty.</li>
+      <li>Recent FOB quotes from India for paprika, pepper and turmeric.</li>
+    </ul></div>
+  </div>
+  <div class="sowhat">
+    <h3>So what</h3>
+    <p>Egypt is a niche account, not a volume market. In the project tender (black pepper, turmeric, nutmeg, clove, celery) none of the main references is Egyptian in origin. The value for Robertet sits on two fronts: serving the houses with a local presence and sourcing seeds and oils from Egypt.</p>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap in">
+  <h2 style="font-size:12px">Method and sources</h2>
+  <p>Built on the reports project. Trade data from UN Comtrade (public preview, consulted 19 November 2026). Company profiles are self-declared. Anything that could not be verified is flagged as such in the text. No figures were invented. Futuring Naturals®</p>
+  <ol>
+    <li>UN Comtrade, reporter Egypt (818), HS 330190 (2020–2025), 130219 and 090421 (2022–2024): comtradeplus.un.org</li>
+    <li>OEC, Spices in Egypt Trade: <a href="https://oec.world/en/profile/bilateral-product/spices/reporter/egy">oec.world/en/profile/bilateral-product/spices/reporter/egy</a></li>
+    <li>Spice Kingdom, Nutrada profile: <a href="https://nutrada.com/suppliers/spice-kingdom">nutrada.com/suppliers/spice-kingdom</a></li>
+    <li>Alaghsan Egypt: <a href="https://spiceexportersdirectory.com/company/alaghsan-egypt-for-herbs-spices-cairo-egypt/">spiceexportersdirectory.com</a></li>
+    <li>Al Rais Egypt: <a href="https://alraisegypt.com/egypt-spices-export/">alraisegypt.com/egypt-spices-export</a></li>
+    <li>USD/EGP rate: <a href="https://arabfinance.com/en/News/newdetails/usd-egp-exchange-rate-on-november-15-2026">Arab Finance, 15 Nov 2026</a></li>
+    <li>ACID: <a href="https://aegypten.ahk.de/en/news2/egypt-to-enforce-mandatory-aci-for-air-freight-starting-january-1-2026">AHK Egypt</a> · <a href="https://www.marken.com/new-rules-for-shipping-to-egypt-what-you-need-to-know">Marken</a></li>
+    <li>Leads and requirements: investigacion_dificil.md, importadores_egipto.md and precios_2026.md (Zauba, Volza, USDA FAIRS 2025, fairs, press releases); sources marked B were not opened.</li>
+    <li>India prices: IndiaMART, ExportersIndia, TradeIndia (listings). Seed prices: Commodity Board, Tridge.</li>
+  </ol>
+</div></footer>
+
+<script>
+(function(){
+  function cv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()||'#004070'}
+  function draw(){
+    var tw=document.getElementById('c-trade'),or=document.getElementById('c-origen');
+    var W=Math.max(300,Math.min(760,tw.clientWidth||760));
+    var yrs=['2020','2021','2022','2023','2024','2025'],imp=[5.52,6.18,7.80,4.28,5.63,6.33],exp=[4.10,4.96,9.34,10.00,6.75,null];
+    var H=230,pl=34,pb=26,pt=14,max=12,gw=(W-pl)/6,bw=Math.min(34,gw/2-6),s='';
+    function y(v){return pt+(H-pt-pb)*(1-v/max)}
+    [0,4,8,12].forEach(function(t){s+='<line x1="'+pl+'" x2="'+W+'" y1="'+y(t)+'" y2="'+y(t)+'" stroke="'+cv('--line')+'"/><text class="m" x="'+(pl-6)+'" y="'+(y(t)+4)+'" text-anchor="end">'+t+'</text>'});
+    yrs.forEach(function(a,i){var cx=pl+gw*i+gw/2;
+      s+='<rect x="'+(cx-bw-2)+'" y="'+y(imp[i])+'" width="'+bw+'" height="'+(y(0)-y(imp[i]))+'" fill="'+cv('--viz1')+'"/>';
+      if(exp[i]!==null)s+='<rect x="'+(cx+2)+'" y="'+y(exp[i])+'" width="'+bw+'" height="'+(y(0)-y(exp[i]))+'" fill="'+cv('--viz3')+'"/>';
+      s+='<text x="'+(cx-bw/2-2)+'" y="'+(y(imp[i])-4)+'" text-anchor="middle">'+imp[i].toFixed(1)+'</text>';
+      if(exp[i]!==null)s+='<text x="'+(cx+bw/2+2)+'" y="'+(y(exp[i])-4)+'" text-anchor="middle">'+exp[i].toFixed(1)+'</text>';
+      s+='<text class="m" x="'+cx+'" y="'+(H-8)+'" text-anchor="middle">'+a+'</text>'});
+    s+='<rect x="'+pl+'" y="0" width="10" height="10" fill="'+cv('--viz1')+'"/><text x="'+(pl+14)+'" y="9">Imports, US$ M</text><rect x="'+(pl+130)+'" y="0" width="10" height="10" fill="'+cv('--viz3')+'"/><text x="'+(pl+144)+'" y="9">Exports, US$ M</text>';
+    tw.innerHTML='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Egypt imports and exports, HS 330190, US$ million, 2020 to 2024">'+s+'</svg>';
+    var rows=[['2022',[74.9,12.2,5.2,7.7]],['2023',[46.8,47.4,0,5.8]],['2024',[59.6,29.9,0,10.5]],['2025',[81.1,9.9,0,9.0]]];
+    var cols=['--viz1','--viz2','--viz3','--viz4'],names=['India','China','Sri Lanka','Other'];
+    var H2=194,pl2=44,bh=28,t='';
+    rows.forEach(function(r,i){var yy=26+i*44,x=pl2,tot=W-pl2-10;
+      t+='<text class="m" x="0" y="'+(yy+18)+'">'+r[0]+'</text>';
+      r[1].forEach(function(v,k){var w=tot*v/100;if(v<=0)return;
+        t+='<rect x="'+x+'" y="'+yy+'" width="'+w+'" height="'+bh+'" fill="'+cv(cols[k])+'"/>';
+        if(w>34)t+='<text x="'+(x+w/2)+'" y="'+(yy+18)+'" text-anchor="middle" style="fill:'+(k<2?'#fff':cv('--fg'))+'">'+v.toFixed(0)+'%</text>';
+        x+=w})});
+    names.forEach(function(n,k){var lx=pl2+k*Math.min(120,(W-pl2)/4);t+='<rect x="'+lx+'" y="0" width="10" height="10" fill="'+cv(cols[k])+'"/><text x="'+(lx+14)+'" y="9">'+n+'</text>'});
+    or.innerHTML='<svg viewBox="0 0 '+W+' '+H2+'" role="img" aria-label="Share by origin in Egypt HS 330190 imports, 2022 to 2024: India 75, 47 and 60 percent; China 12, 47 and 30 percent">'+t+'</svg>';
+
+    var L=document.title.indexOf('Egipto')>=0?'es':'en';
+    var ex=document.getElementById('c-export');
+    if(ex){
+      var D=[['Saudi Arabia','Arabia Saudita',1.853,1.615],['Libya','Libia',1.540,0.606],['France','Francia',1.202,1.787],['Yemen','Yemen',0.468,0.278],['Iraq','Irak',0.258,null],['UAE','EAU',0.245,0.113],['Germany','Alemania',0.202,0.645]];
+      var pl3=84,rh=26,H3=34+D.length*rh,mx=2.0,tot3=W2-pl3-96,u='';
+      var W2=Math.max(300,Math.min(760,ex.clientWidth||760));tot3=W2-pl3-96;
+      function xx(v){return pl3+tot3*v/mx}
+      u+='<rect x="0" y="0" width="10" height="10" fill="'+cv('--viz1')+'"/><text x="14" y="9">2024, US$ M</text><rect x="'+(W2>420?120:92)+'" y="0" width="8" height="8" transform="rotate(45 '+((W2>420?120:92)+4)+' 5)" fill="'+cv('--surface')+'" stroke="'+cv('--fg')+'"/><text x="'+((W2>420?120:92)+14)+'" y="9">2023</text>';
+      D.forEach(function(r,i){var yy=24+i*rh,nm=L==='es'?r[1]:r[0];
+        u+='<text x="0" y="'+(yy+14)+'">'+nm+'</text>';
+        u+='<rect x="'+pl3+'" y="'+yy+'" width="'+(xx(r[2])-pl3)+'" height="16" fill="'+cv('--viz1')+'"/>';
+        u+='<text x="'+(xx(r[2])+6)+'" y="'+(yy+13)+'">'+r[2].toFixed(2)+' · '+Math.round(r[2]/6.745*100)+'%</text>';
+        if(r[3]!==null){var cx2=xx(r[3]);u+='<rect x="'+(cx2-4)+'" y="'+(yy+4)+'" width="8" height="8" transform="rotate(45 '+cx2+' '+(yy+8)+')" fill="'+cv('--surface')+'" stroke="'+cv('--fg')+'" stroke-width="1.2"/>'}
+      });
+      ex.innerHTML='<svg viewBox="0 0 '+W2+' '+(H3)+'" role="img" aria-label="'+(L==='es'?'Destinos de exportación de Egipto HS 330190 en 2024, millones de dólares, con el valor de 2023 como referencia':'Egypt HS 330190 export destinations in 2024, US$ million, with the 2023 value as reference')+'">'+u+'</svg>';
+    }
+  }
+  draw();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(draw,120)});
+  if(window.matchMedia){var mq=matchMedia('(prefers-color-scheme: dark)');if(mq.addEventListener)mq.addEventListener('change',draw)}
+  window.__draw=draw;
+})();
+</script>
